@@ -1,4 +1,4 @@
-# Archipreneur Mind · Website V1.2
+# Archipreneur Mind · Website V1.3
 
 Personal brand site for **Heba Mootassem**, architect, Doha.
 Static HTML, CSS and JavaScript. No build step, no dependencies, no external calls. Ready for GitHub Pages.
@@ -96,4 +96,5 @@ GitHub Pages cannot send email, so the form works in one of two ways. Set this o
 4. Private residence (concrete shell to finished): year (shows "Recent")
 5. Confirm the Oman award = Al Khuwair Development Company Design Competition, 2nd Place, 2004
 6. Copy approval (Home sub-line, About statement, "How a project grows" intro, Services intro)
-7. Brightside to confirm United Construction dates (portfolio/site 2011–18 vs healthcare CVs 2014–24)
+7. Read and approve the Privacy Policy and Terms of Use
+8. Brightside to confirm United Construction dates (portfolio/site 2011–18 vs healthcare CVs 2014–24)

@@ -293,3 +293,24 @@ html.js .p-services .steps4.in li{opacity:1;transform:none}
 .cr{position:absolute;left:10px;bottom:8px;z-index:3;font-size:10px;letter-spacing:.05em;color:#fff;text-shadow:0 1px 4px rgba(0,0,0,.7);pointer-events:none}
 .cr2{position:absolute;left:16px;bottom:14px;z-index:3;font-size:11px;letter-spacing:.08em;color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.6)}
 .p-about .tlo .m,.p-index .iimg{position:relative}
+
+/* V1.3 · legal pages */
+.p-legal .lg{padding:170px 0 130px}
+.p-legal .lgg{display:grid;grid-template-columns:4fr 7fr;gap:110px;align-items:start}
+.p-legal .lg-a{position:sticky;top:40px}
+.p-legal .lg-a h1{font-family:var(--serif);font-weight:300;font-size:72px;line-height:1}
+.p-legal .lg-a h1 em{font-style:italic;color:var(--midnight)}
+.p-legal .lg-a p{font-family:var(--serif);font-size:22px;line-height:1.5;color:#444;margin:24px 0 20px}
+.p-legal .lg-u{display:block;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--clay);margin-bottom:34px}
+.p-legal .lg-b{border-top:1px solid var(--near-black)}
+.p-legal .lg-s{padding:34px 0;border-bottom:1px solid var(--rule)}
+.p-legal .lg-s h2{font-family:var(--serif);font-weight:400;font-size:28px;margin-bottom:14px}
+.p-legal .lg-s p,.p-legal .lg-s li{font-size:16px;line-height:1.75;color:#444;font-weight:300;max-width:62ch}
+.p-legal .lg-s p+p{margin-top:12px}
+.p-legal .lg-s ul{list-style:none;margin:6px 0 12px}
+.p-legal .lg-s li{position:relative;padding-left:18px}
+.p-legal .lg-s li::before{content:'';position:absolute;left:0;top:.85em;width:7px;height:1px;background:var(--gold)}
+.p-legal .lg-s a{color:var(--midnight);border-bottom:1px solid var(--gold)}
+.p-contact .consent{font-size:13px;color:var(--drift);line-height:1.5}
+.p-contact .consent a{color:var(--midnight);border-bottom:1px solid var(--gold)}
+@media(max-width:900px){.p-legal .lg{padding:120px 0 80px}.p-legal .lgg{grid-template-columns:1fr;gap:40px}.p-legal .lg-a{position:static}.p-legal .lg-a h1{font-size:48px}}
