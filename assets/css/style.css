@@ -288,3 +288,8 @@ html.js .p-services .steps4.in li{opacity:1;transform:none}
  html.js [data-rv],html.js [data-rv] *{opacity:1!important;transform:none!important;clip-path:none!important}
  .mq-t,.cf2 .hf img,.p-about .ahi img{animation:none!important}
 }
+
+/* V1.2 · image credits */
+.cr{position:absolute;left:10px;bottom:8px;z-index:3;font-size:10px;letter-spacing:.05em;color:#fff;text-shadow:0 1px 4px rgba(0,0,0,.7);pointer-events:none}
+.cr2{position:absolute;left:16px;bottom:14px;z-index:3;font-size:11px;letter-spacing:.08em;color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.6)}
+.p-about .tlo .m,.p-index .iimg{position:relative}

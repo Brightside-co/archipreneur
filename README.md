@@ -1,4 +1,4 @@
-# Archipreneur Mind · Website V1.1
+# Archipreneur Mind · Website V1.2
 
 Personal brand site for **Heba Mootassem**, architect, Doha.
 Static HTML, CSS and JavaScript. No build step, no dependencies, no external calls. Ready for GitHub Pages.
@@ -88,6 +88,12 @@ GitHub Pages cannot send email, so the form works in one of two ways. Set this o
 - No reference to the Luxury Convoy interview.
 - Floral & Events is offered through F&H Roses (co-owned).
 
-## 8. Open items for Heba (V1.1 review)
+## 8. Open items for Heba
 
-Raven Reports photographer credit · Oman award title and year · Kookhakkigong year · Fragmented Mirrors year · private residence year · Lusail Villa year · beach villa naming and photos · ownership of IMG_5793 and IMG_9637 · the white stone seaside villa (project, role, year) · copy approval · F&H Roses website link when it launches.
+1. Keep the name "H.H. Sheikha Moza" on the beach villa, or anonymise as "Private Beach Residence" (as in the portfolio)
+2. Ownership of IMG_5793 (Maha Al Hajri) and IMG_9637 (Dr Mazen); neither is on the site
+3. Fragmented Mirrors: year
+4. Private residence (concrete shell to finished): year (shows "Recent")
+5. Confirm the Oman award = Al Khuwair Development Company Design Competition, 2nd Place, 2004
+6. Copy approval (Home sub-line, About statement, "How a project grows" intro, Services intro)
+7. Brightside to confirm United Construction dates (portfolio/site 2011–18 vs healthcare CVs 2014–24)
